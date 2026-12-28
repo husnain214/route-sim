@@ -1,0 +1,16 @@
+{
+ "message": "Main Boulevard Gulberg band hai",
+ "alert": {
+  "type": "road_blocked",
+  "target": "Main Boulevard Gulberg",
+  "duration_min": null
+ },
+ "road": "Main Boulevard Gulberg",
+ "problems": [],
+ "decisions": [
+  {
+   "problem": "S4: cannot be reached",
+   "decision": "manual"
+  }
+ ]
+}
