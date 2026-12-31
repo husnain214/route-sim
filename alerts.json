@@ -1,0 +1,191 @@
+[
+  {
+    "text": "Canal Road is blocked",
+    "language": "english",
+    "type": "road_blocked",
+    "target": "Canal Road",
+    "duration_min": null
+  },
+  {
+    "text": "Main Boulevard closed for 30 minutes due to a protest",
+    "language": "english",
+    "type": "road_blocked",
+    "target": "Main Boulevard",
+    "duration_min": 30
+  },
+  {
+    "text": "Can't get through MM Alam Road, it's flooded",
+    "language": "english",
+    "type": "road_blocked",
+    "target": "MM Alam Road",
+    "duration_min": null
+  },
+  {
+    "text": "Rider 2 has a flat tyre",
+    "language": "english",
+    "type": "vehicle_down",
+    "target": "Rider 2",
+    "duration_min": null
+  },
+  {
+    "text": "This is rider 1, my bike broke down, need 45 minutes",
+    "language": "english",
+    "type": "vehicle_down",
+    "target": "Rider 1",
+    "duration_min": 45
+  },
+  {
+    "text": "Rider 3's engine won't start",
+    "language": "english",
+    "type": "vehicle_down",
+    "target": "Rider 3",
+    "duration_min": null
+  },
+  {
+    "text": "Stop S5 needs their medicine urgently",
+    "language": "english",
+    "type": "rush_order",
+    "target": "S5",
+    "duration_min": null
+  },
+  {
+    "text": "New urgent order for S8, deliver within 20 minutes",
+    "language": "english",
+    "type": "rush_order",
+    "target": "S8",
+    "duration_min": 20
+  },
+  {
+    "text": "Big problem here, call me",
+    "language": "english",
+    "type": "unclear",
+    "target": null,
+    "duration_min": null
+  },
+  {
+    "text": "کینال روڈ بند ہے",
+    "language": "urdu",
+    "type": "road_blocked",
+    "target": "Canal Road",
+    "duration_min": null
+  },
+  {
+    "text": "مین بلیوارڈ پر احتجاج ہے، آدھا گھنٹہ راستہ بند رہے گا",
+    "language": "urdu",
+    "type": "road_blocked",
+    "target": "Main Boulevard",
+    "duration_min": 30
+  },
+  {
+    "text": "فیروز پور روڈ پر پانی کھڑا ہے، گزرنا ممکن نہیں",
+    "language": "urdu",
+    "type": "road_blocked",
+    "target": "Ferozepur Road",
+    "duration_min": null
+  },
+  {
+    "text": "رائیڈر 2 کی بائیک پنکچر ہو گئی ہے",
+    "language": "urdu",
+    "type": "vehicle_down",
+    "target": "Rider 2",
+    "duration_min": null
+  },
+  {
+    "text": "میں رائیڈر 1 ہوں، بائیک خراب ہے، 20 منٹ لگیں گے",
+    "language": "urdu",
+    "type": "vehicle_down",
+    "target": "Rider 1",
+    "duration_min": 20
+  },
+  {
+    "text": "رائیڈر 3 کی موٹر سائیکل اسٹارٹ نہیں ہو رہی",
+    "language": "urdu",
+    "type": "vehicle_down",
+    "target": "Rider 3",
+    "duration_min": null
+  },
+  {
+    "text": "S4 کو دوائی فوراً چاہیے",
+    "language": "urdu",
+    "type": "rush_order",
+    "target": "S4",
+    "duration_min": null
+  },
+  {
+    "text": "S9 کا نیا ارجنٹ آرڈر ہے، 15 منٹ میں پہنچانا ہے",
+    "language": "urdu",
+    "type": "rush_order",
+    "target": "S9",
+    "duration_min": 15
+  },
+  {
+    "text": "یہاں بہت مسئلہ ہے",
+    "language": "urdu",
+    "type": "unclear",
+    "target": null,
+    "duration_min": null
+  },
+  {
+    "text": "Canal Road block hai",
+    "language": "roman_urdu",
+    "type": "road_blocked",
+    "target": "Canal Road",
+    "duration_min": null
+  },
+  {
+    "text": "Jail Road pe jaloos hai, 1 ghanta band rahegi",
+    "language": "roman_urdu",
+    "type": "road_blocked",
+    "target": "Jail Road",
+    "duration_min": 60
+  },
+  {
+    "text": "Gurumangat Road khudi hui hai, rasta nahi hai",
+    "language": "roman_urdu",
+    "type": "road_blocked",
+    "target": "Gurumangat Road",
+    "duration_min": null
+  },
+  {
+    "text": "Rider 2 ka bike puncture hogaya",
+    "language": "roman_urdu",
+    "type": "vehicle_down",
+    "target": "Rider 2",
+    "duration_min": null
+  },
+  {
+    "text": "Rider 1 bol raha hoon, bike kharab hai, 25 minute lagenge",
+    "language": "roman_urdu",
+    "type": "vehicle_down",
+    "target": "Rider 1",
+    "duration_min": 25
+  },
+  {
+    "text": "Rider 3 ki chain toot gayi",
+    "language": "roman_urdu",
+    "type": "vehicle_down",
+    "target": "Rider 3",
+    "duration_min": null
+  },
+  {
+    "text": "S5 ko urgent medicine chahiye",
+    "language": "roman_urdu",
+    "type": "rush_order",
+    "target": "S5",
+    "duration_min": null
+  },
+  {
+    "text": "S11 ka rush order hai, 30 min mein pohanchana hai",
+    "language": "roman_urdu",
+    "type": "rush_order",
+    "target": "S11",
+    "duration_min": 30
+  },
+  {
+    "text": "yar kuch masla ho gaya hai",
+    "language": "roman_urdu",
+    "type": "unclear",
+    "target": null,
+    "duration_min": null
+  }
+]
