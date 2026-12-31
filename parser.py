@@ -2,6 +2,9 @@ import json, sys, time
 from typing import Literal, Optional
 from pydantic import BaseModel
 from google import genai
+from dotenv import load_dotenv
+
+load_dotenv()
 
 MODEL = "gemini-3.5-flash-lite"
 
